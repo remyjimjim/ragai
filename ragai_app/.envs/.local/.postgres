@@ -1,0 +1,7 @@
+# PostgreSQL
+# ------------------------------------------------------------------------------
+POSTGRES_HOST=postgres
+POSTGRES_PORT=5432
+POSTGRES_DB=ragai_app
+POSTGRES_USER=kEGhsSDdMnIcgUDoPKwzngppReQUxeKI
+POSTGRES_PASSWORD=ypYOOUhBsd9yBbyI9rcV3qpdLvK7skN7rsJSCqnXp3eJbDsvrgznDgw10CqD7K0y
